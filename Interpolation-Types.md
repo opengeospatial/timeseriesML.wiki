@@ -11,7 +11,7 @@ We'd like to harmonize Interpolation Types across OGC Standards. Currently found
 - http://www.opengis.net/def/timeseries/InterpolationCode/MinPrec
 - http://www.opengis.net/def/timeseries/InterpolationCode/TotalPrec - missing
 - http://www.opengis.net/def/timeseries/InterpolationCode/AverageSucc
-- http://www.opengis.net/def/timeseries/InterpolationCode/TotalSucc - missing
+- http://www.opengis.net/def/timeseries/InterpolationCode/TotalSucc
 - http://www.opengis.net/def/timeseries/InterpolationCode/MinSucc
 - http://www.opengis.net/def/timeseries/InterpolationCode/MaxSucc
 - http://www.opengis.net/def/timeseries/InterpolationCode/ConstPrec
