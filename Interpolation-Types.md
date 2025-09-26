@@ -18,6 +18,9 @@ We'd like to harmonize Interpolation Types across OGC Standards. Currently found
 - http://www.opengis.net/def/timeseries/InterpolationCode/ConstSucc
 - http://www.opengis.net/def/timeseries/InterpolationCode/Statistical - missing
 
+### Issues in ttl
+TotalPrec is listed as http://www.opengis.net/def/timeseries/InterpolationCode/PrecTotal
+
 ## 19123 
 - None 
 - Nearest neighbour 
